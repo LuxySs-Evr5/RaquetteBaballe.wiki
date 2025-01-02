@@ -5,9 +5,7 @@ This Wiki serves as the central hub for all documentation related to the **Arkan
 ## Sections
 - [Getting Started](./Getting-Started) - Learn how to install and run the game.
 - [Game Features](./Game-Features) - Explore the unique features of the game.
-- [How to Contribute](./How-to-Contribute) - Guidelines for contributing to the project.
-- [Release Notes](./Release-Notes) - Details about each release version.
-- [Known Issues](./Known-Issues) - Current issues and potential workarounds.
+- [How to Create a Level](./How-to-Create-a-Level) - Guidelines for contributing to the project.
 
 ---
 
