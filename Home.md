@@ -1,4 +1,4 @@
-# Welcome to the Arkanoid Wiki
+# Welcome to the Raquette Baballe Wiki
 
 This Wiki serves as the central hub for all documentation related to the **Raquette Baballe Game**.
 
