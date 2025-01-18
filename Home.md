@@ -1,6 +1,6 @@
 # Welcome to the Arkanoid Wiki
 
-This Wiki serves as the central hub for all documentation related to the **Arkanoid Game**.
+This Wiki serves as the central hub for all documentation related to the **Raquette Baballe Game**.
 
 ## Sections
 - [Getting Started](./Getting-Started) - Learn how to install and run the game.
@@ -10,5 +10,5 @@ This Wiki serves as the central hub for all documentation related to the **Arkan
 ---
 
 ## About the Game
-**Arkanoid** is a classic arcade-inspired game built with love and attention to detail. Enjoy immersive gameplay, custom levels, and much more!
+**Raquette Baballe** is a classic arcade-inspired game built with love and attention to detail. Enjoy immersive gameplay, custom levels, and much more!
 
