@@ -59,13 +59,13 @@
 After compilation, the executable will be available in the project root directory. For `Linux`, run the game with:
 
 ```sh
-./arkanoid
+./raquette-baballe
 ```
 
 For `Windows`, run the game with:
 
 ```cmd
-arkanoid.exe
+raquette-baballe.exe
 ```
 
 # Game Controls
